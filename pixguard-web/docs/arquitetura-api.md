@@ -38,4 +38,4 @@ IDs JSON numéricos; dinheiro com BigDecimal no Java, datas de ocorrência Local
 
 401 indica sessão ausente/expirada; 403 indica falta de permissão ou CSRF inválido; 404 também protege registros de outro proprietário; 409 indica conflito ou dependência. Exclusão de tipo vinculado a ocorrência é recusada, não convertida automaticamente em desativação.
 
-O contrato detalhado dos seis recursos CRUD e os comandos de teste ficam no README do backend.
+Os comandos de execução e teste ficam no README principal do repositório. Os DTOs e controllers do backend definem o contrato dos seis recursos CRUD.

@@ -5,7 +5,7 @@
 - Biblioteca Web integrada à API: listagem paginada completa, consulta por slug, busca e categorias dos dados reais.
 - Criação, edição e exclusão de conteúdo pela sessão ADMIN, com CSRF, invalidação de cache e mensagens de erro. Exclusão com dependências é recusada pelo servidor.
 - Retirada do provider demonstrativo das rotas e das indicações incorretas de modo demonstrativo.
-- READMEs Web, Android e backend atualizados, com links dos três repositórios, execução e limites do ambiente local.
+- Documentação de execução dos três projetos consolidada no README principal do repositório.
 - Arquitetura documentada e roteiro de aproximadamente 20 minutos para quatro pessoas, sem alteração de código ao vivo.
 
 ## Evidências
@@ -17,8 +17,8 @@
 
 ## Antes da entrega formal
 
-- Preencher nomes completos e contribuições reais dos quatro integrantes nos READMEs. Essas informações não foram fornecidas.
-- Publicar as alterações locais nos três repositórios e conferir o acesso do professor. Os remotes estão configurados; esta revisão não realizou commit nem push.
+- Preencher nomes completos e contribuições reais dos quatro integrantes no README principal. Essas informações não foram fornecidas.
+- Conferir o acesso do professor ao repositório unificado, que contém backend, Web e Android.
 - Ensaiar o roteiro no equipamento da apresentação, principalmente as telas autenticadas, rotação e fonte ampliada do Android. A revisão visual desta etapa não cobriu todos esses estados nem o CRUD administrativo autenticado no navegador.
 
-A integração funcional e a documentação estão preparadas para a demonstração acadêmica local. Não se trata de validação integral de produção. O APK release ainda exige URL HTTPS real, conforme o README Android.
+A integração funcional e a documentação estão preparadas para a demonstração acadêmica local. Não se trata de validação integral de produção. O APK release ainda exige URL HTTPS real, conforme o README principal.

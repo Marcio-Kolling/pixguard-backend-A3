@@ -121,7 +121,7 @@ Mostrar `src/test/library-api.test.ts` no Web e `app/src/test/java/com/pixguard/
 
 “Os testes verificam contratos HTTP, paginação, erros, sessão e CSRF. O teste de integração usa duas sessões independentes, uma diretamente na API e outra pelo proxy Web, cria dados temporários, compara alterações e remove seus próprios dados. Isso verifica a persistência compartilhada; o fluxo que acabamos de demonstrar complementa a verificação das interfaces.”
 
-“No backend também há uma suíte isolada para CRUD, autorização, concorrência e rollback. O banco de teste é separado do banco de trabalho. Os READMEs explicam como executar cada projeto e seus testes.”
+“No backend também há uma suíte isolada para CRUD, autorização, concorrência e rollback. O banco de teste é separado do banco de trabalho. O README principal explica como executar cada projeto e seus testes.”
 
 Fechamento: “Entregamos duas interfaces consumindo uma API centralizada, com persistência, autorização, CRUD e análise educativa. Os repositórios documentam a execução e as responsabilidades de cada parte.”
 

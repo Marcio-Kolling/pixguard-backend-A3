@@ -33,7 +33,7 @@ Para conferir apenas as consultas públicas no navegador:
 - `http://localhost:8081/api/tipos-golpe`
 - `http://localhost:8081/api/perguntas`
 
-A interface Web continua demonstrativa; as novas operações ainda não estão conectadas às telas.
+Web e Android consomem esta API: cadastro/login, perfil, catálogo, ocorrências, análise e histórico. A biblioteca Web também oferece administração real para ADMIN.
 
 ## Autenticação e CSRF
 
@@ -80,7 +80,7 @@ WHERE email = 'email-da-sua-conta' AND ativo = TRUE AND senha_hash IS NOT NULL;
 ```
 
 Use HTTPS e cookie Secure na implantação; Web/Android devem manter cookies e CSRF. A configuração de CORS para
-um frontend em outra origem ainda deve ser definida na etapa de integração.
+um frontend em outra origem deve ser configurada na implantação. No desenvolvimento, o Web usa proxy /api para localhost:8081.
 
 ## Recursos CRUD
 
@@ -99,7 +99,7 @@ ADMIN não ganha acesso às ocorrências, análises ou respostas privadas de out
 
 Listas usam `page=0&size=20`, tamanho entre 1 e 100, e retornam
 `{content,totalElements,totalPages,number,size}`. Ordenação fixa: ID, ou ordem/ID nas perguntas e respostas.
-IDs são números neste contrato. Enums usam valores internos em maiúsculas; o frontend deverá adaptar esses DTOs.
+IDs são números neste contrato. Enums usam valores internos em maiúsculas; os clientes adaptam esses DTOs.
 PUT recebe todos os campos editáveis. Campos de proprietário, datas de criação, pesos históricos e perfis são definidos pelo servidor.
 
 O endpoint anterior `GET /api/public/tipos-golpe` foi preservado: retorna um array de tipos ativos, sem paginação.
@@ -154,7 +154,7 @@ POST de resposta: `{"analiseId":1,"perguntaId":1,"valor":true}`.
 PUT de resposta: `{"valor":false}`. Não altera pergunta, análise nem snapshots.
 
 Análises finalizadas e suas respostas não podem ser editadas. O proprietário pode excluir o agregado completo;
-o servidor remove respostas e orientações na mesma transação. O cálculo está disponível conforme a seção abaixo; o dashboard permanece como etapa seguinte.
+o servidor remove respostas e orientações na mesma transação. O cálculo está disponível conforme a seção abaixo; Web e Android já exibem resultado e histórico.
 
 ### Erros e integridade
 
@@ -252,3 +252,15 @@ Catálogo vazio ou com mais de 100 perguntas ativas retorna 409.
 O catálogo é bloqueado durante a transação, inclusive o intervalo de inserção no MySQL REPEATABLE READ;
 análise, respostas e orientações são gravadas em conjunto, sem alterar o schema. A suíte isolada também testa
 as classificações, persistência, versões do formulário e do rascunho, preservação dos snapshots e propriedade.
+
+## Projeto integrado e equipe
+
+- Web: https://github.com/Marcio-Kolling/PixGuard_Projeto_Completo
+- Backend: https://github.com/Marcio-Kolling/pixguard-backend-A3
+- Android: https://github.com/Marcio-Kolling/PixGuard_APP_V1
+
+Requisitos locais: JDK 21, MySQL e schema inicializado. O SQL de referência está em `docs/fase2/modelo-mysql8-v1.sql` no repositório Web. Revise-o e use um banco vazio para a primeira instalação; não reaplique sobre dados existentes. Configure as credenciais localmente, sem publicá-las: Spring aceita SPRING_DATASOURCE_URL, SPRING_DATASOURCE_USERNAME e SPRING_DATASOURCE_PASSWORD. Não altere ddl-auto para recriar tabelas.
+
+A sincronização das ocorrências usa consultas periódicas dos clientes a cada cinco segundos; não é WebSocket. Os dados só aparecem entre plataformas quando ambas apontam para este backend e usam a mesma conta.
+
+Equipe: preencher os quatro nomes completos e contribuições reais antes da entrega. O roteiro de apresentação está em `docs/roteiro-apresentacao.md` no repositório Web.

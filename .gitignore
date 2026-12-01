@@ -1,0 +1,22 @@
+# Dependências e saídas locais
+**/node_modules/
+**/.output/
+**/.wrangler/
+**/.tanstack/
+**/dist/
+**/coverage/
+**/target/
+**/.gradle/
+**/.kotlin/
+**/.idea/
+**/build/
+**/local.properties
+*.iml
+*.log
+*.jks
+*.keystore
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+<resources>
+<color name="pg_background">#F6F8FA</color><color name="pg_surface">#FFFFFF</color>
+<color name="pg_primary">#008F80</color><color name="pg_text">#192C3C</color>
+<color name="pg_muted">#627384</color><color name="pg_border">#DCE3E9</color>
+<color name="pg_accent">#E1F3EF</color><color name="pg_danger">#B42318</color>
+<color name="pg_warning">#825C08</color><color name="pg_danger_soft">#FEECE9</color>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+<style name="Theme.PixGuard" parent="android:style/Theme.Material.Light.NoActionBar">
+<item name="android:fontFamily">@font/dm_sans</item><item name="android:colorAccent">@color/pg_primary</item>
+<item name="android:windowLightStatusBar">true</item>
+<item name="android:windowBackground">@color/pg_background</item><item name="android:navigationBarColor">@color/pg_text</item>
+<item name="android:statusBarColor">@color/pg_surface</item><item name="android:colorControlActivated">@color/pg_primary</item>
+</style></resources>

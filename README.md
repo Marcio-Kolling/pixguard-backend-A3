@@ -75,12 +75,6 @@ Execute os comandos na pasta correspondente:
 
 A suíte de escrita do backend usa banco separado: execute `pixguard-backend/scripts/Test-CrudIsolado.ps1` com PowerShell 7 e MySQL local. O script cria um schema de teste sem copiar os dados de trabalho. O teste real Android/Web é opcional: configure `PIXGUARD_TEST_API=http://localhost:8081` e `PIXGUARD_TEST_WEB=http://localhost:8080`, mantenha os servidores ativos e execute `testDebugUnitTest --rerun-tasks`. Ele cria e remove seus próprios dados de teste; não deve ser usado em produção.
 
-## Documentação
-
-- [Arquitetura e integração](pixguard-web/docs/arquitetura-api.md)
-- [Modelo relacional](pixguard-web/docs/fase2/modelagem-relacional-v1.md)
-- [Roteiro de apresentação para quatro integrantes](pixguard-web/docs/roteiro-apresentacao.md)
-
 ## Integrantes
 
 Preencher os nomes completos e as contribuições efetivamente realizadas antes da entrega:

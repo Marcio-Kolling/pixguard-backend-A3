@@ -87,7 +87,7 @@ Preencher os nomes completos e as contribuições efetivamente realizadas antes 
 
 | Integrante | Contribuição |
 | --- | --- |
-| A preencher | A preencher |
-| A preencher | A preencher |
-| A preencher | A preencher |
-| A preencher | A preencher |
+| Nicolas de Souza Vitorino | 172422397 |
+| Marcio Augusto Kolling | 172222589 |
+| Artur Cezar de Paula Vargas | 172518448 |
+| Romolo cavalheiro Cavalcante | 1725110268 |

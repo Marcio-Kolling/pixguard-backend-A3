@@ -85,7 +85,7 @@ A suíte de escrita do backend usa banco separado: execute `pixguard-backend/scr
 
 Preencher os nomes completos e as contribuições efetivamente realizadas antes da entrega:
 
-| Integrante | Contribuição |
+| Integrante | RA |
 | --- | --- |
 | Nicolas de Souza Vitorino | 172422397 |
 | Marcio Augusto Kolling | 172222589 |
